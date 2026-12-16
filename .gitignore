@@ -1,0 +1,12 @@
+# Este repositorio solo publica metadata y la imagen de estado.
+*.log
+*.tmp
+__pycache__/
+.env
+.env.*
+*credentials*.json
+*service-account*.json
+
+# El motor privado se descarga aqui durante la corrida. Ignorarlo hace
+# imposible que el codigo privado acabe publicado por descuido.
+private/
